@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maze Generator by ShivaRK17</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        canvas {
+            display: block;
+            background: #000;
+            margin: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <div style="display: flex;align-items: center;gap: 3px;">
+        <h2>Maze Generator</h2>
+        <span>by</span>
+        <a target="_blank" href="https://github.com/ShivaRK17/">ShivaRK17</a>
+    </div>
+    <div style="margin-bottom: 3px;">
+        <label for="side">Enter box size: </label>
+        <input type="number" id="side" min="3" max="50">
+        <button type="submit" id="submit">Submit</button>
+    </div>
+    <canvas id="canvas"></canvas>
+    <script src="script.js"></script>
+</body>
+
+</html>
